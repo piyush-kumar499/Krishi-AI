@@ -1,0 +1,13 @@
+{
+  "name": "krishiradar",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"python -m uvicorn backend.main:app --reload --port 8000\" \"cd frontend && npm run dev:frontend\"",
+    "dev:backend": "python -m uvicorn backend.main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev:frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

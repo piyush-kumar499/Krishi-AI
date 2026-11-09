@@ -1,0 +1,74 @@
+{
+  "wheat": {
+    "brown_rust": {
+      "name_en": "Brown Rust",
+      "name_hi": "भूरा रतुआ",
+      "temp_min": 20, "temp_max": 25,
+      "humidity_min": 80,
+      "leaf_wetness_hours_min": 6,
+      "growth_stages": ["tillering", "jointing", "flowering", "grain_filling"],
+      "yield_loss_mild_pct": 10,
+      "yield_loss_severe_pct": 50,
+      "treatment": "प्रोपिकोनाजोल फफूंदनाशक छिड़कें",
+      "treatment_en": "Apply Propiconazole fungicide",
+      "cost_per_acre": 500,
+      "savings_per_acre": 3000
+    },
+    "yellow_rust": {
+      "name_en": "Yellow Rust",
+      "name_hi": "पीला रतुआ",
+      "temp_min": 10, "temp_max": 15,
+      "humidity_min": 85,
+      "leaf_wetness_hours_min": 8,
+      "growth_stages": ["tillering", "jointing", "flowering"],
+      "yield_loss_mild_pct": 5,
+      "yield_loss_severe_pct": 40,
+      "treatment": "टेब्यूकोनाजोल फफूंदनाशक छिड़कें",
+      "treatment_en": "Apply Tebuconazole fungicide",
+      "cost_per_acre": 600,
+      "savings_per_acre": 4000
+    },
+    "powdery_mildew": {
+      "name_en": "Powdery Mildew",
+      "name_hi": "चूर्णिल आसिता",
+      "temp_min": 15, "temp_max": 25,
+      "humidity_min": 70,
+      "leaf_wetness_hours_min": 4,
+      "growth_stages": ["tillering", "jointing", "flowering"],
+      "yield_loss_mild_pct": 5,
+      "yield_loss_severe_pct": 25,
+      "treatment": "सल्फर आधारित फफूंदनाशक छिड़कें",
+      "treatment_en": "Apply Sulphur-based fungicide",
+      "cost_per_acre": 400,
+      "savings_per_acre": 2000
+    },
+    "loose_smut": {
+      "name_en": "Loose Smut",
+      "name_hi": "लहसुनी स्मट",
+      "temp_min": 20, "temp_max": 25,
+      "humidity_min": 60,
+      "leaf_wetness_hours_min": 0,
+      "growth_stages": ["flowering", "grain_filling"],
+      "yield_loss_mild_pct": 5,
+      "yield_loss_severe_pct": 20,
+      "treatment": "बीज उपचार करें (कार्बेन्डाजिम)",
+      "treatment_en": "Seed treatment (Carbendazim)",
+      "cost_per_acre": 300,
+      "savings_per_acre": 1500
+    },
+    "karnal_bunt": {
+      "name_en": "Karnal Bunt",
+      "name_hi": "करनाल बंट",
+      "temp_min": 15, "temp_max": 20,
+      "humidity_min": 70,
+      "leaf_wetness_hours_min": 0,
+      "growth_stages": ["grain_filling"],
+      "yield_loss_mild_pct": 2,
+      "yield_loss_severe_pct": 15,
+      "treatment": "प्रोपिकोनाजोल छिड़कें (ग्रेन फिलिंग चरण में)",
+      "treatment_en": "Apply Propiconazole at grain filling",
+      "cost_per_acre": 500,
+      "savings_per_acre": 2500
+    }
+  }
+}

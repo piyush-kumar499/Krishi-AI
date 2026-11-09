@@ -1,0 +1,7 @@
+{
+  "wheat": { "price_per_quintal": 2275, "trend": "stable", "trend_pct": 0.5 },
+  "rice": { "price_per_quintal": 2300, "trend": "up", "trend_pct": 3.2 },
+  "maize": { "price_per_quintal": 2090, "trend": "down", "trend_pct": -1.1 },
+  "mustard": { "price_per_quintal": 5650, "trend": "up", "trend_pct": 5.0 },
+  "sugarcane": { "price_per_quintal": 350, "trend": "stable", "trend_pct": 0.2 }
+}

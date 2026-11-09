@@ -1,0 +1,47 @@
+{
+  "wheat": {
+    "sowing": { "kc": 0.4, "days": 15 },
+    "tillering": { "kc": 0.7, "days": 25 },
+    "jointing": { "kc": 1.0, "days": 30 },
+    "flowering": { "kc": 1.15, "days": 15 },
+    "grain_filling": { "kc": 0.9, "days": 20 },
+    "normal_yield_qt_per_acre": 20,
+    "msp_per_quintal": 2275
+  },
+  "rice": {
+    "sowing": { "kc": 1.05, "days": 30 },
+    "tillering": { "kc": 1.1, "days": 30 },
+    "jointing": { "kc": 1.2, "days": 25 },
+    "flowering": { "kc": 1.2, "days": 15 },
+    "grain_filling": { "kc": 0.9, "days": 20 },
+    "normal_yield_qt_per_acre": 22,
+    "msp_per_quintal": 2300
+  },
+  "maize": {
+    "sowing": { "kc": 0.3, "days": 20 },
+    "tillering": { "kc": 0.7, "days": 25 },
+    "jointing": { "kc": 1.0, "days": 30 },
+    "flowering": { "kc": 1.2, "days": 15 },
+    "grain_filling": { "kc": 0.8, "days": 20 },
+    "normal_yield_qt_per_acre": 25,
+    "msp_per_quintal": 2090
+  },
+  "mustard": {
+    "sowing": { "kc": 0.4, "days": 25 },
+    "tillering": { "kc": 0.7, "days": 30 },
+    "jointing": { "kc": 0.9, "days": 30 },
+    "flowering": { "kc": 1.0, "days": 20 },
+    "grain_filling": { "kc": 0.7, "days": 20 },
+    "normal_yield_qt_per_acre": 8,
+    "msp_per_quintal": 5650
+  },
+  "sugarcane": {
+    "sowing": { "kc": 0.4, "days": 30 },
+    "tillering": { "kc": 0.8, "days": 60 },
+    "jointing": { "kc": 1.25, "days": 90 },
+    "flowering": { "kc": 1.2, "days": 30 },
+    "grain_filling": { "kc": 0.75, "days": 30 },
+    "normal_yield_qt_per_acre": 300,
+    "msp_per_quintal": 350
+  }
+}

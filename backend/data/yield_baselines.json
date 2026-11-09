@@ -1,0 +1,22 @@
+{
+  "wheat": {
+    "Hardoi": 20, "Sitapur": 19, "Barabanki": 18, "Lucknow": 21,
+    "default": 20
+  },
+  "rice": {
+    "Hardoi": 22, "Sitapur": 21, "Barabanki": 20, "Lucknow": 23,
+    "default": 22
+  },
+  "maize": {
+    "Hardoi": 25, "Sitapur": 24, "Barabanki": 23, "Lucknow": 26,
+    "default": 25
+  },
+  "mustard": {
+    "Hardoi": 8, "Sitapur": 7, "Barabanki": 7, "Lucknow": 8,
+    "default": 8
+  },
+  "sugarcane": {
+    "Hardoi": 300, "Sitapur": 290, "Barabanki": 280, "Lucknow": 310,
+    "default": 300
+  }
+}
